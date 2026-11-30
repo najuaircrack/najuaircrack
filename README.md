@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="./assets/naju-signature.png">
-  <img src="./assets/naju-signature.gif" width="100%" alt="Pixel-art Naju blinks beside his wordmark while a purple robot turns to its keyboard">
+  <img src="./assets/naju-signature.gif" width="100%" alt="Naju’s purple robot turns to its keyboard beside the naju. wordmark">
 </picture>
 
 # I’m Najwan. Most people call me Naju.
