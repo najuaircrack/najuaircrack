@@ -5,28 +5,49 @@
 
 # I’m Najwan. Most people call me Naju.
 
-Running roleplay servers in Kerala gave me two jobs at once. I wrote the world players logged into, and I looked after the machines that kept it running. You can see both sides in my work, from a Pawn gamemode to the backup button in a hosting panel.
+All Kerala Roleplay (AKRP) was my starting point. Running it gave me two jobs at once. I wrote the world players logged into, and I looked after the machines that kept it running. You can see both sides in my work, from a Pawn gamemode to the backup button in a hosting panel.
 
 [Portfolio](https://naju.me) · [Email me](mailto:kcnajwan7@gmail.com) · [All repositories](https://github.com/najuaircrack?tab=repositories)
 
-## From the game to the machine
+## Selected builds
 
-### <img src="./assets/icons/game.svg" width="24" alt=""> The world players see
+<table>
+  <tr>
+    <td width="50%" valign="top" align="left">
+      <img src="./assets/project-network.svg" width="160" alt="Network testing">
+      <h3><a href="https://github.com/najuaircrack/Qevoryx">Qevoryx</a></h3>
+      <p>I built a terminal panel for running repeatable network tests. It remembers the settings between runs and shows what the packet generator is doing while a test is in progress.</p>
+    </td>
+    <td width="50%" valign="top" align="left">
+      <img src="./assets/project-storage.svg" width="160" alt="Server operations">
+      <h3><a href="https://github.com/najuaircrack/pterodactyl-mysql-backup">MySQL Backup Manager</a></h3>
+      <p>The restore button I wanted as a host. Server owners can schedule encrypted backups, send them to remote storage, and restore a database from inside Pterodactyl.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top" align="left">
+      <img src="./assets/project-compiler.svg" width="160" alt="Bytecode tools">
+      <h3><a href="https://github.com/najuaircrack/PyDeAMX">PyDeAMX</a></h3>
+      <p>What survives when a Pawn gamemode is compiled? PyDeAMX turns AMX bytecode back into readable Pawn and flags the parts it can’t confidently recover.</p>
+    </td>
+    <td width="50%" valign="top" align="left">
+      <img src="./assets/project-model.svg" width="160" alt="Local AI">
+      <h3><a href="https://github.com/najuaircrack/Nanoforge">Latticekin</a></h3>
+      <p>My local AI workbench. I’m exploring how to follow a coding model’s proposed patch through approval, testing, and replay. The repository still carries its original name, Nanoforge.</p>
+    </td>
+  </tr>
+</table>
 
-**[All Kerala Roleplay V5](https://github.com/najuaircrack/AKRP-V5)** is my community’s roleplay gamemode, written in Pawn. If you’re more interested in what happens after compilation, **[PyDeAMX](https://github.com/najuaircrack/PyDeAMX)** works in the other direction. It turns AMX bytecode back into readable Pawn and reports the parts it can’t confidently recover.
+## Smaller tools
 
-### <img src="./assets/icons/cloud.svg" width="24" alt=""> The restore button
-
-**[MySQL Backup Manager](https://github.com/najuaircrack/pterodactyl-mysql-backup)** puts database recovery inside Pterodactyl. A server owner can schedule an encrypted backup, send it to remote storage, and restore it from the same panel. Underneath, each database gets its own queued job, so the operator can see what’s waiting and what finished.
-
-### <img src="./assets/icons/network.svg" width="24" alt=""> What’s hitting the wire?
-
-When traffic spikes, I want to know where it’s coming from and how fast packets are arriving. **[Nettop](https://github.com/najuaircrack/Nettop)** shows both in a Linux terminal. Try `nettop demo` after installation to see the interface without capturing traffic. **[UDPscope](https://github.com/najuaircrack/UDPscope)** takes a closer look at UDP.
-
-## On my workbench
-
-**[Latticekin](https://github.com/najuaircrack/Nanoforge)** is my local AI experiment. I’m exploring how to trace a coding model’s proposed patch from approval through testing and replay. The repo still lives under its original name, `Nanoforge`.
+| Project | What I use it for |
+| :--- | :--- |
+| **[Nettop](https://github.com/najuaircrack/Nettop)** | Seeing who’s sending traffic to a Linux machine and how fast packets are arriving. Try `nettop demo` after installation. |
+| **[UDPscope](https://github.com/najuaircrack/UDPscope)** | Digging into a UDP spike with packet statistics, source IPs, and timing patterns. |
+| **[Stego](https://github.com/najuaircrack/Stego)** | Embedding a file in a PNG and recovering the original bytes from the image. |
 
 Outside the public repos, I work on hosting control panels, Linux packet filtering, and multiplayer clients for Windows and Android.
+
+---
 
 **Open to software and systems engineering roles.** [Get in touch ↗](mailto:kcnajwan7@gmail.com)
