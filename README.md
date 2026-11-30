@@ -1,156 +1,110 @@
-<div align="center">
+<img src="./assets/profile-hero.svg" width="100%" alt="Naju — personal engineering portfolio" />
 
-<img src="./assets/profile-hero.svg" width="100%" alt="Naju — Software & Systems Engineer. Cloud, systems, networks and applications." />
+# Software & Systems Engineer
 
-<br/>
+Cloud infrastructure · Systems programming · Network engineering · Full-stack development
 
-<a href="https://naju.me"><img src="https://img.shields.io/badge/Portfolio-0f172a?style=for-the-badge&logo=googlechrome&logoColor=5eead4" alt="Portfolio"/></a>
-<a href="mailto:kcnajwan7@gmail.com"><img src="https://img.shields.io/badge/Email-0f172a?style=for-the-badge&logo=gmail&logoColor=5eead4" alt="Email"/></a>
-<a href="https://github.com/najuaircrack?tab=repositories"><img src="https://img.shields.io/badge/Repositories-0f172a?style=for-the-badge&logo=github&logoColor=5eead4" alt="Repositories"/></a>
+I build software across the stack, from Linux networking and native applications to distributed control planes and user-facing products. My focus is on understanding the underlying systems and building for reliability, performance, security and maintainability.
 
-</div>
+Kerala, India · Open to engineering opportunities
 
-## About
-
-I build software across the stack — from Linux networking and native applications to distributed control planes, cloud infrastructure and user-facing products.
-
-I work at the intersection of software and infrastructure, with an emphasis on performance, reliability, security and maintainability. I like understanding the systems beneath the abstractions I use.
-
-## Engineering domains
-
-<img src="./assets/engineering-domains.svg" width="100%" alt="Cloud infrastructure; systems and networking; application engineering; game engineering; developer tools; experimental research." />
-
-## Selected work
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### ☁️ Cloud control planes
-
-Customer, reseller and operator platforms covering service provisioning, billing, tenancy, virtualization and node-side execution.
-
-`Go` `Laravel` `Next.js` `Proxmox`
-
-</td>
-<td width="50%" valign="top">
-
-### ◈ Network orchestration
-
-Distributed GRE tunnel management with centralized desired state, asynchronous jobs and Linux node agents.
-
-`Go` `NestJS` `PostgreSQL` `Redis`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### ⛨ Defensive networking
-
-Kernel-level ingress filtering and centralized fleet management using XDP/eBPF with native user-space components.
-
-`C` `C++` `Rust` `libbpf`
-
-</td>
-<td width="50%" valign="top">
-
-### 🎮 Multiplayer engineering
-
-Cross-platform game ecosystem spanning native Windows and Android clients, server components, protocol contracts and web services.
-
-`C++` `Java` `Pawn` `Tauri`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### ▦ Application platforms
-
-Full-stack booking and marketplace applications with customer experiences, operator dashboards and mobile interfaces.
-
-`React` `Next.js` `Laravel` `Flutter`
-
-</td>
-<td width="50%" valign="top">
-
-### ⌘ Developer tooling
-
-Database backup automation, developer-oriented file managers, network diagnostics and bytecode analysis.
-
-`Python` `PHP` `TypeScript` `Linux`
-
-</td>
-</tr>
-</table>
-
-<sub>Selected work includes private repositories, experiments and products under active development.</sub>
-
-## Open-source projects
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### <a href="https://github.com/najuaircrack/AKRP-V5">AKRP V5 ↗</a>
-
-Multiplayer roleplay gamemode for open.mp / SA-MP, developed and maintained for the All Kerala Roleplay community.
-
-<img src="https://img.shields.io/github/stars/najuaircrack/AKRP-V5?style=flat-square&color=0f766e&label=stars" alt="Stars"/> <img src="https://img.shields.io/badge/Pawn-334155?style=flat-square" alt="Pawn"/>
-
-</td>
-<td width="50%" valign="top">
-
-### <a href="https://github.com/najuaircrack/pterodactyl-mysql-backup">Pterodactyl MySQL Backup ↗</a>
-
-Scheduled database backups with remote storage, encryption, retention policies and Blueprint integration.
-
-<img src="https://img.shields.io/github/stars/najuaircrack/pterodactyl-mysql-backup?style=flat-square&color=0f766e&label=stars" alt="Stars"/> <img src="https://img.shields.io/badge/PHP-334155?style=flat-square&logo=php" alt="PHP"/>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### <a href="https://github.com/najuaircrack/Nanoforge">Nanoforge ↗</a>
-
-Experimental transformer framework for exploring language model internals and training models from scratch.
-
-<img src="https://img.shields.io/github/stars/najuaircrack/Nanoforge?style=flat-square&color=0f766e&label=stars" alt="Stars"/> <img src="https://img.shields.io/badge/Python-334155?style=flat-square&logo=python" alt="Python"/>
-
-</td>
-<td width="50%" valign="top">
-
-### <a href="https://github.com/najuaircrack/Nettop">Nettop ↗</a>
-
-Linux-first terminal network monitor with live traffic metrics, IP ranking and scriptable controls.
-
-<img src="https://img.shields.io/github/stars/najuaircrack/Nettop?style=flat-square&color=0f766e&label=stars" alt="Stars"/> <img src="https://img.shields.io/badge/Linux-334155?style=flat-square&logo=linux" alt="Linux"/>
-
-</td>
-</tr>
-</table>
-
-## Technology stack
-
-<table>
-<tr><td width="25%"><b>Systems & languages</b></td><td><img src="https://skillicons.dev/icons?i=c,cpp,rust,go,python,bash,java,ts,js,php,dart&perline=11" alt="C, C++, Rust, Go, Python, Bash, Java, TypeScript, JavaScript, PHP, Dart"/><br/><sub>Pawn · Win32 · JNI</sub></td></tr>
-<tr><td><b>Web, desktop & mobile</b></td><td><img src="https://skillicons.dev/icons?i=react,nextjs,flutter,tauri,tailwind,vite,androidstudio" alt="React, Next.js, Flutter, Tauri, Tailwind, Vite, Android Studio"/></td></tr>
-<tr><td><b>Backend & APIs</b></td><td><img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,laravel,nginx" alt="Node.js, Express, NestJS, Laravel, Nginx"/><br/><sub>REST · WebSockets · Distributed agents</sub></td></tr>
-<tr><td><b>Data & messaging</b></td><td><img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,prisma" alt="PostgreSQL, MySQL, MongoDB, Redis, Prisma"/><br/><sub>BullMQ · SQL · Asynchronous jobs</sub></td></tr>
-<tr><td><b>Infrastructure</b></td><td><img src="https://skillicons.dev/icons?i=linux,debian,ubuntu,docker,cloudflare,githubactions,git" alt="Linux, Debian, Ubuntu, Docker, Cloudflare, GitHub Actions, Git"/><br/><sub>Proxmox · Pterodactyl · Virtualization · CI/CD</sub></td></tr>
-<tr><td><b>Networking & research</b></td><td><img src="https://img.shields.io/badge/eBPF%20%2F%20XDP-0f172a?style=flat-square&logo=linux&logoColor=5eead4" alt="eBPF/XDP"/> <img src="https://img.shields.io/badge/GRE%20%2F%20TCP%20IP-0f172a?style=flat-square" alt="GRE/TCP IP"/> <img src="https://img.shields.io/badge/NumPy-0f172a?style=flat-square&logo=numpy&logoColor=5eead4" alt="NumPy"/><br/><sub>libbpf · Netfilter · Protocol engineering · Transformers</sub></td></tr>
-</table>
+<a href="https://naju.me"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-102d37?style=for-the-badge&logo=googlechrome&logoColor=79eadb" /></a> <a href="mailto:kcnajwan7@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-102d37?style=for-the-badge&logo=gmail&logoColor=79eadb" /></a> <a href="https://github.com/najuaircrack?tab=repositories"><img alt="Repositories" src="https://img.shields.io/badge/Repositories-102d37?style=for-the-badge&logo=github&logoColor=79eadb" /></a>
 
 ---
 
-<div align="center">
+## 01 — Selected engineering work
 
-**Always interested in difficult engineering problems and building reliable products.**
+A selection of systems and products I'm developing, grouped by the problems they solve.
 
-Open to software, systems and infrastructure engineering opportunities.
+### <img src="./assets/icons/cloud.svg" width="28" height="28" alt="" /> Cloud infrastructure
+Hosting control planes for customers, resellers and operators, with tenancy, billing, resource provisioning, virtualization and node-side execution.
 
-<a href="https://naju.me">naju.me</a> &nbsp; / &nbsp; <a href="mailto:kcnajwan7@gmail.com">Get in touch</a>
+`Go` · `Laravel` · `Next.js` · `Proxmox`
 
-</div>
+### <img src="./assets/icons/network.svg" width="28" height="28" alt="" /> Systems & network engineering
+Distributed GRE orchestration with desired-state reconciliation and node agents; Linux ingress filtering and fleet management using eBPF/XDP and native user-space components.
+
+`C` · `C++` · `Rust` · `Go` · `Linux`
+
+### <img src="./assets/icons/game.svg" width="28" height="28" alt="" /> Native & multiplayer engineering
+Cross-platform multiplayer ecosystem with native Windows and Android clients, server components, protocol contracts, signed releases and web services.
+
+`C++` · `Java` · `Pawn` · `Tauri`
+
+### <img src="./assets/icons/app.svg" width="28" height="28" alt="" /> Application engineering
+Full-stack booking and marketplace applications, administrative dashboards and mobile experiences backed by real application APIs.
+
+`TypeScript` · `React` · `Laravel` · `Flutter`
+
+*These projects include private repositories and work in development. Descriptions reflect engineering scope, not claims of production readiness.*
+
+---
+
+## 02 — Public projects
+
+Explore the code, documentation and experiments available on GitHub.
+
+### <img src="./assets/icons/terminal.svg" width="28" height="28" alt="" /> Developer tools
+**[Pterodactyl MySQL Backup](https://github.com/najuaircrack/pterodactyl-mysql-backup)** · `PHP`  
+Scheduled database backups with remote storage, encryption, retention and Blueprint integration.  
+<img src="https://img.shields.io/github/stars/najuaircrack/pterodactyl-mysql-backup?style=flat-square&label=stars&color=17665f&labelColor=334155" alt="GitHub stars for Pterodactyl MySQL Backup" />
+
+**[PyDeAMX](https://github.com/najuaircrack/PyDeAMX)** · `Python`  
+Pawn bytecode decompilation with explicit recovery and compiler-assisted verification.  
+<img src="https://img.shields.io/github/stars/najuaircrack/PyDeAMX?style=flat-square&label=stars&color=17665f&labelColor=334155" alt="GitHub stars for PyDeAMX" />
+
+### <img src="./assets/icons/network.svg" width="28" height="28" alt="" /> Networking & observability
+**[Nettop](https://github.com/najuaircrack/Nettop)** · `Python`  
+Linux-first terminal network monitor with live traffic metrics and a scriptable CLI.  
+<img src="https://img.shields.io/github/stars/najuaircrack/Nettop?style=flat-square&label=stars&color=17665f&labelColor=334155" alt="GitHub stars for Nettop" />
+
+**[UDPscope](https://github.com/najuaircrack/UDPscope)** · `Python`  
+UDP traffic diagnostics, packet statistics and structured network analysis on Linux.  
+<img src="https://img.shields.io/github/stars/najuaircrack/UDPscope?style=flat-square&label=stars&color=17665f&labelColor=334155" alt="GitHub stars for UDPscope" />
+
+### <img src="./assets/icons/game.svg" width="28" height="28" alt="" /> Game development
+**[AKRP V5](https://github.com/najuaircrack/AKRP-V5)** · `Pawn`  
+Open.mp / SA-MP roleplay gamemode developed and maintained for the All Kerala Roleplay community.  
+<img src="https://img.shields.io/github/stars/najuaircrack/AKRP-V5?style=flat-square&label=stars&color=17665f&labelColor=334155" alt="GitHub stars for AKRP V5" />
+
+### <img src="./assets/icons/research.svg" width="28" height="28" alt="" /> Research & experimentation
+**[Nanoforge](https://github.com/najuaircrack/Nanoforge)** · `Python / NumPy`  
+Experimental transformer framework for understanding language model architectures and training from scratch.  
+<img src="https://img.shields.io/github/stars/najuaircrack/Nanoforge?style=flat-square&label=stars&color=17665f&labelColor=334155" alt="GitHub stars for Nanoforge" />
+
+**[Stego](https://github.com/najuaircrack/Stego)** · `Applied security`  
+Cross-language PNG steganography library with authenticated encryption and adaptive embedding.  
+<img src="https://img.shields.io/github/stars/najuaircrack/Stego?style=flat-square&label=stars&color=17665f&labelColor=334155" alt="GitHub stars for Stego" />
+
+[Explore all public repositories →](https://github.com/najuaircrack?tab=repositories)
+
+---
+
+## 03 — Technology & tools
+
+**Systems & languages**  
+<img src="https://skillicons.dev/icons?i=c,cpp,rust,go,python,bash&perline=6" alt="c, cpp, rust, go, python, bash" />  
+Pawn · Win32 · JNI
+
+**Application development**  
+<img src="https://skillicons.dev/icons?i=ts,js,php,java,dart,react,nextjs,flutter,tauri,tailwind&perline=6" alt="ts, js, php, java, dart, react, nextjs, flutter, tauri, tailwind" />  
+Web · Desktop · Android · Cross-platform mobile
+
+**Backend & data**  
+<img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,laravel,postgres,mysql,mongodb,redis,prisma&perline=6" alt="nodejs, express, nestjs, laravel, postgres, mysql, mongodb, redis, prisma" />  
+REST · WebSockets · BullMQ · Distributed jobs
+
+**Infrastructure & operations**  
+<img src="https://skillicons.dev/icons?i=linux,docker,nginx,cloudflare,githubactions,git&perline=6" alt="linux, docker, nginx, cloudflare, githubactions, git" />  
+Proxmox · Pterodactyl · Virtualization · CI/CD
+
+**Networking & research**  
+`eBPF` · `XDP` · `libbpf` · `GRE` · `Netfilter` · `TCP/IP` · `NumPy`
+
+---
+
+## 04 — Connect
+
+Interested in software engineering, infrastructure and systems work where the underlying technical problems matter.
+
+[**naju.me**](https://naju.me) · [Get in touch](mailto:kcnajwan7@gmail.com)
