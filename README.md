@@ -3,54 +3,57 @@
   <img src="./assets/robot-ink.gif" width="100%" alt="A grayscale robot types beside Naju’s italic wordmark">
 </picture>
 
-# I’m Najwan. Most people call me Naju.
+<h1>I’m Najwan. Most people call me Naju.</h1>
 
-All Kerala Roleplay (AKRP) was my starting point. Running it gave me two jobs at once. I wrote the world players logged into, and I looked after the machines that kept it running. You can see both sides in my work, from a Pawn gamemode to the backup button in a hosting panel.
+<p>All Kerala Roleplay was my starting point. I wrote the world players logged into and looked after the machines that kept it running. These days I build hosting dashboards, Linux networking tools, and the occasional tool for taking compiled code apart.</p>
 
-[Portfolio](https://naju.me) · [Email me](mailto:kcnajwan7@gmail.com) · [All repositories](https://github.com/najuaircrack?tab=repositories)
+<p><a href="https://naju.me">Portfolio</a> &nbsp;·&nbsp; <a href="https://github.com/najuaircrack?tab=repositories">Repositories</a> &nbsp;·&nbsp; <a href="mailto:kcnajwan7@gmail.com">Email me</a></p>
 
-## What I build
+<h2><img src="./assets/ink/work.png" width="100%" alt="What I build"></h2>
 
 <table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="./assets/gallery/qevoryx.webp"><img src="./assets/gallery/qevoryx.webp" width="100%" alt="Enterprise terminal showing the Qevoryx dragon and service panels"></a>
-      <p><img src="./assets/gallery/qevoryx-mark.png" width="22" height="22" alt=""> <strong><a href="https://github.com/najuaircrack/Qevoryx">Qevoryx</a></strong></p>
-      <p>I built this terminal console for network testing. Pictured here is the Enterprise interface. The public edition includes the local testing panel and CLI.</p>
-    </td>
-    <td width="50%" valign="top">
-      <a href="./assets/gallery/cybroxa-site.webp"><img src="./assets/gallery/cybroxa-site.webp" width="100%" alt="Cybroxa homepage with its service map and purple robot"></a>
-      <p><img src="./assets/gallery/cybroxa-mark.png" width="22" height="22" alt=""> <strong><a href="https://cybroxa.com">Cybroxa · Hosting site</a></strong></p>
-      <p>The public side of my hosting work. Visitors can explore services, compare hosting plans, and find their way into the customer portal.</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="./assets/gallery/cybroxa-workspace.webp"><img src="./assets/gallery/cybroxa-workspace.webp" width="100%" alt="Cybroxa dashboard with resources, billing and account activity"></a>
-      <p><img src="./assets/gallery/cybroxa-mark.png" width="22" height="22" alt=""> <strong>Cybroxa · Client workspace</strong></p>
-      <p>Once a customer signs in, this is their view of resources, deployments, invoices, and support.</p>
-    </td>
-    <td width="50%" valign="top">
-      <a href="./assets/gallery/akrp-origin.webp"><img src="./assets/gallery/akrp-origin.webp" width="100%" alt="AKRP V7 running on mobile with the in-game phone open"></a>
-      <p><strong>Where I started · AKRP</strong></p>
-      <p>A snapshot from All Kerala Roleplay. The phone on the right is part of the game, running inside the mobile client.</p>
-    </td>
-  </tr>
+<tr>
+<td width="50%" valign="top">
+<a href="./assets/gallery/qevoryx.webp"><img src="./assets/ink/qevoryx.webp" width="100%" alt="Qevoryx — network testing. Open the original screenshot."></a>
+<p>The terminal I built for network testing. This is the Enterprise console. The public edition includes the local testing panel and CLI.</p>
+<p><a href="https://github.com/najuaircrack/Qevoryx">Public repository ↗</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="./assets/gallery/cybroxa-site.webp"><img src="./assets/ink/cybroxa-site.webp" width="100%" alt="Cybroxa — hosting site. Open the original screenshot."></a>
+<p>The public side of my hosting work. Visitors can explore services, compare plans, and open the customer portal.</p>
+<p><a href="https://cybroxa.com">Visit Cybroxa ↗</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="./assets/gallery/cybroxa-workspace.webp"><img src="./assets/ink/cybroxa-workspace.webp" width="100%" alt="Client workspace — cybroxa. Open the original screenshot."></a>
+<p>The other side of Cybroxa. Once signed in, customers can manage resources, deployments, invoices, and support in one place.</p>
+<p><a href="./assets/gallery/cybroxa-workspace.webp">View dashboard ↗</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="./assets/gallery/akrp-origin.webp"><img src="./assets/ink/akrp-origin.webp" width="100%" alt="Where I started — all kerala roleplay. Open the original screenshot."></a>
+<p>A scene from AKRP V7 on mobile. The phone on the right runs inside the game client.</p>
+<p><a href="./assets/gallery/akrp-origin.webp">View game screen ↗</a></p>
+</td>
+</tr>
 </table>
 
-## More of my work
+<h2><img src="./assets/ink/tools.png" width="100%" alt="More of my work"></h2>
 
-| Project | What I use it for |
-| :--- | :--- |
-| **[MySQL Backup Manager](https://github.com/najuaircrack/pterodactyl-mysql-backup)** | Scheduling encrypted backups and restoring databases from inside Pterodactyl. |
-| **[PyDeAMX](https://github.com/najuaircrack/PyDeAMX)** | Recovering readable Pawn from compiled AMX bytecode and identifying what the compiler erased. |
-| **[Latticekin](https://github.com/najuaircrack/Nanoforge)** | Exploring how a local coding model’s proposed patch can be approved, tested, and replayed. |
-| **[Nettop](https://github.com/najuaircrack/Nettop)** | Seeing who’s sending traffic to a Linux machine and how fast packets are arriving. Try `nettop demo` after installation. |
-| **[UDPscope](https://github.com/najuaircrack/UDPscope)** | Digging into a UDP spike with packet statistics, source IPs, and timing patterns. |
-| **[Stego](https://github.com/najuaircrack/Stego)** | Embedding a file in a PNG and recovering the original bytes from the image. |
+<table>
+<thead><tr><th align="left">Project</th><th align="left">What it does</th></tr></thead>
+<tbody>
+<tr><td><strong><a href="https://github.com/najuaircrack/pterodactyl-mysql-backup">MySQL Backup Manager</a></strong></td><td>Schedule encrypted backups and restore a database inside Pterodactyl.</td></tr>
+<tr><td><strong><a href="https://github.com/najuaircrack/PyDeAMX">PyDeAMX</a></strong></td><td>Recover readable Pawn from compiled AMX bytecode.</td></tr>
+<tr><td><strong><a href="https://github.com/najuaircrack/Nanoforge">Latticekin</a></strong></td><td>Trace a local coding model’s proposed patch through approval, testing, and replay.</td></tr>
+<tr><td><strong><a href="https://github.com/najuaircrack/Nettop">Nettop</a></strong></td><td>See who is sending traffic to a Linux machine. Try <code>nettop demo</code> after installation.</td></tr>
+<tr><td><strong><a href="https://github.com/najuaircrack/UDPscope">UDPscope</a></strong></td><td>Investigate UDP traffic spikes using source IPs, packet counts, and timing.</td></tr>
+<tr><td><strong><a href="https://github.com/najuaircrack/Stego">Stego</a></strong></td><td>Embed a file in a PNG and recover its original bytes.</td></tr>
+</tbody>
+</table>
 
-Outside the public repos, I work on hosting control panels, Linux packet filtering, and multiplayer clients for Windows and Android.
+<h2><img src="./assets/ink/contact.png" width="100%" alt="Get in touch"></h2>
 
----
+<p>Outside the public repos, I work on hosting control panels, Linux packet filtering, and multiplayer clients for Windows and Android. I’m open to freelance projects and software and systems engineering roles.</p>
 
-**Open to software and systems engineering roles.** [Get in touch ↗](mailto:kcnajwan7@gmail.com)
+<p><a href="mailto:kcnajwan7@gmail.com"><strong>Email Najwan ↗</strong></a> &nbsp;·&nbsp; <a href="https://naju.me">Visit my portfolio</a></p>
