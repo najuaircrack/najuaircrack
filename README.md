@@ -7,7 +7,7 @@
 
 <p>All Kerala Roleplay was my starting point. I wrote the world players logged into and looked after the machines that kept it running. These days I build hosting dashboards, Linux networking tools, and the occasional tool for taking compiled code apart.</p>
 
-<p><a href="https://naju.me">Portfolio</a> &nbsp;·&nbsp; <a href="https://github.com/najuaircrack?tab=repositories">Repositories</a> &nbsp;·&nbsp; <a href="mailto:kcnajwan7@gmail.com">Email me</a></p>
+<p><a href="https://najwan.cybroxa.com">Portfolio</a> &nbsp;·&nbsp; <a href="https://github.com/najuaircrack?tab=repositories">Repositories</a> &nbsp;·&nbsp; <a href="mailto:kcnajwan7@gmail.com">Email me</a></p>
 
 <h2><img src="./assets/ink/work.png" width="100%" alt="What I build"></h2>
 
