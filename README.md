@@ -20,7 +20,7 @@ My brother and I learned Pawn by breaking game modes and putting them back toget
   <a href="https://github.com/najuaircrack/terrabpf"><img src="./assets/portfolio/terrabpf.svg" width="49%" alt="Terrabpf · Linux XDP firewall with offline rule checks"></a>
   <a href="https://github.com/najuaircrack/agent-scopeway"><img src="./assets/portfolio/scopeway.svg" width="49%" alt="Agent Scopeway · Command-line review and testing for coding agents"></a>
   <a href="https://github.com/najuaircrack/PyDeAMX"><img src="./assets/portfolio/pydeamx.svg" width="49%" alt="PyDeAMX · Python decompiler that recovers Pawn from AMX bytecode"></a>
-  <a href="https://github.com/najuaircrack/Nanoforge"><img src="./assets/portfolio/latticekin.svg" width="49%" alt="Latticekin · Local coding assistant with human review and tests"></a>
+  <a href="https://github.com/najuaircrack/DeskBison"><img src="./assets/portfolio/deskbison.svg" width="49%" alt="DeskBison · Python toolkit for training small language models and running local AI agents"></a>
 </p>
 
 ## More work
